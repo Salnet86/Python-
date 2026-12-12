@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestione Foto BLOB</title>
+</head>
+<body>
+    <h2>Immagini salvate nel Database</h2>
+    <a href="{% url 'inserisci' %}">+ Carica un'altra immagine</a>
+    <hr>
+
+    {% for item in foto_lista %}
+        <div style="border: 1px solid #ccc; padding: 15px; margin-bottom: 15px; width: 350px;">
+            <p><strong>ID Record:</strong> {{ item.id }}</p>
+
+            <img src="data:image/jpeg;base64,{{ item.get_immagine_base64 }}" width="200" alt="Immagine BLOB">
+
+            <br><br>
+
+            <form action="{% url 'aggiorna' item.id %}" method="POST" enctype="multipart/form-data" style="margin-bottom: 10px;">
+                {% csrf_token %}
+                <input type="file" name="nuova_foto" accept="image/*" required>
+                <button type="submit">Aggiorna</button>
+            </form>
+
+            <form action="{% url 'cancella' item.id %}" method="POST">
+                {% csrf_token %}
+                <button type="submit" style="color: red;">Cancella</button>
+            </form>
+        </div>
+    {% empty %}
+        <p>Nessuna immagine presente nel database.</p>
+    {% endfor %}
+</body>
+</html>

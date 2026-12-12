@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Nuovo insegnante</title>
+</head>
+<body>
+
+    <h1>Inserimento nuovo insegnante</h1>
+
+    {% if errore %}
+        <p style="color:red">{{ errore }}</p>
+    {% endif %}
+
+    <form method="POST" enctype="multipart/form-data">
+
+        {% csrf_token %}
+
+        <p>
+            Nome:<br>
+            <input type="text" name="nome" required>
+        </p>
+
+        <p>
+            Cognome:<br>
+            <input type="text" name="cognome" required>
+        </p>
+
+        <p>
+            Data di nascita:<br>
+            <input type="date" name="data_nascita" required>
+        </p>
+
+        <p>
+            Fotografia:<br>
+            <input type="file" name="foto"
+                   accept="image/jpeg,image/png,image/webp">
+        </p>
+
+        <button type="submit">Salva insegnante</button>
+
+    </form>
+
+    <a href="{% url 'lista_insegnanti' %}">
+        Torna all'elenco
+    </a>
+
+</body>
+</html>

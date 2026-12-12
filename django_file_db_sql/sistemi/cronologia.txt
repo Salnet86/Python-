@@ -1,0 +1,1000 @@
+  104  python3 ./editor/Beremiz.py
+  105  python3 -m pip install Pyro5
+  106  clear
+  107  python3 -m pip install Pyro5
+  108  clear
+  109  python3 ./editor/Beremiz.py
+  110  python3 -m pip install PyPubSub
+  111  clera
+  112  clear
+  113  python3 ./editor/Beremiz.py
+  114  clear
+  115  python3 ./editor/Beremiz.py
+  116  clear
+  117  python3 ./editor/Beremiz.py
+  118  clear
+  119  python3 ./editor/Beremiz.py
+  120  clear
+  121  python3 ./editor/Beremiz.py
+  122  clear
+  123  python3 ./editor/Beremiz.py
+  124  clear
+  125  history | grep -Ei 'openplc|git|python|pip|npm|docker|apt|make|cmake'
+  126  clear
+  127  python3 -m pip freeze > pip_librerie.txt
+  128  cd ~/OpenPLC_Editor
+  129  python3 ./editor/Beremiz.py
+  130  clear
+  131  python3 ./editor/Beremiz.py
+  132  clear
+  133  cd ~/OpenPLC_Editor
+  134  python3 ./editor/Beremiz.py
+  135  clear
+  136  python3 ./editor/Beremiz.py
+  137  cd ~/OpenPLC_Editor
+  138  python3 ./editor/Beremiz.py
+  139  cd ~/OpenPLC_Editor
+  140  python3 ./editor/Beremiz.py
+  141  cd ~/OpenPLC_Editor
+  142  python3 ./editor/Beremiz.py
+  143  cd ~/OpenPLC_Editor
+  144  python3 ./editor/Beremiz.py
+  145  python3 -c "import cairo; print(cairo.version)"
+  146  python3 -c "import gi; print('GI OK')"
+  147  echo $DISPLAY
+  148  echo $XDG_SESSION_TYPE
+  149  python3 -c "import cairo; print(cairo.cairo_version_string())"
+  150  python3 -c "import gi; gi.require_version('Gtk', '3.0'); from gi.repository import Gtk; print(Gtk.get_major_version(), Gtk.get_minor_version())"
+  151  python3 editor/service.py -h
+  152  clear
+  153  service.py -p 61810 -i localhost -x 1 /tmp/tmps_md_kxh
+  154  cd ~/OpenPLC_Editor
+  155  python3 ./editor/Beremiz.py
+  156  python3 editor/service.py -x 0 /tmp/testplc
+  157  mkdir -p /tmp/testplc/tmp
+  158  python3 editor/service.py -x 0 /tmp/testplc
+  159  clear
+  160  exit
+  161  clear
+  162  cd ~/OpenPLC_Editor
+  163  python3 ./editor/Beremiz.py
+  164  reboot
+  165  cd ~/OpenPLC_Editor
+  166  python3 ./editor/Beremiz.py
+  167  clear
+  168  python3 /home/utente/OpenPLC_Editor/editor/service.py -p 61573 -i localhost -x 1 /tmp/tmp1eb9jph8
+  169  clear
+  170  python3 ./editor/Beremiz.py
+  171  cd ~/OpenPLC_Editor
+  172  python3 ./editor/Beremiz.py
+  173  echo $XDG_SESSION_TYPE
+  174  echo $DISPLAY
+  175  echo $WAYLAND_DISPLAY
+  176  wayland
+  177  echo $XDG_SESSION_TYPE
+  178  echo $DISPLAY
+  179  echo $WAYLAND_DISPLAY
+  180  /usr/bin/python3 -c "import cairo; print('Cairo:', cairo.__file__); print('Versione:', cairo.version)"
+  181  /usr/bin/python3 -c "import wx; print('wxPython:', wx.version())"
+  182  dpkg -l | grep -E 'python3-cairo|python3-wx|libcairo'
+  183  clear
+  184  cd ~/OpenPLC_Editor
+  185  ls -la .venv/bin/python3
+  186  ./.venv/bin/python3 ./editor/Beremiz.py
+  187  cd ~/OpenPLC_Editor
+  188  ./.venv/bin/python3 --version
+  189  ./.venv/bin/pip --version
+  190  ./.venv/bin/pip list | grep -Ei 'wx|cairo|beremiz'
+  191  ls -la .venv/lib/python3.9/site-packages/ | grep -Ei 'wx|cairo'
+  192  clear
+  193  ls -la
+  194  grep -nEi 'wxpython|wx|venv|cairo' install.sh 2>/dev/null
+  195  wxPython==4.2.0
+  196  cd ~/OpenPLC_Editor
+  197  ./install.sh
+  198  cd ~/OpenPLC_Editor
+  199  ./.venv/bin/python3 -c "import wx; print(wx.version())"
+  200  cd ~/OpenPLC_Editor
+  201  sed -n '1,110p' install.sh
+  202  clear
+  203  "$VENV_DIR/bin/python" -m pip install wxPython==4.2.0
+  204  cd ~/OpenPLC_Editor
+  205  ./.venv/bin/python3 -m pip install wxPython==4.2.0
+  206  cd ~/OpenPLC_Editor
+  207  ./.venv/bin/python3 -m pip install attrdict
+  208  clear
+  209  ./.venv/bin/python3 -m pip install wxPython==4.2.0
+  210  cd ~/OpenPLC_Editor
+  211  python3 ./editor/Beremiz.py
+  212  cd ~/OpenPLC_Editor
+  213  ./.venv/bin/python3 -m pip install attrdict
+  214  ./.venv/bin/python3 -c "from attrdict import AttrDict; print('attrdict OK')"
+  215  cd ~/OpenPLC_Editor
+  216  ./.venv/bin/python3 -m pip install --no-build-isolation wxPython==4.2.0
+  217  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grep
+  218  pid 3279
+  219  kill 3279
+  220  kill -9
+  221  clear
+  222  cd ~/OpenPLC_Editor
+  223  python3 ./editor/Beremiz.py
+  224  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grep
+  225  kill 3279
+  226  cd ~/OpenPLC_Editor
+  227  python3 ./editor/Beremiz.py
+  228  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grep
+  229  kill 3279
+  230  python3 ./editor/Beremiz.py
+  231  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grep
+  232  kill 3279
+  233  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grep
+  234  clear
+  235  cd ~/OpenPLC_Editor
+  236  python3 ./editor/Beremiz.py
+  237  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grep
+  238  cd ~/OpenPLC_Editor
+  239  python3 ./editor/Beremiz.py
+  240  clear
+  241  cd ~/OpenPLC_Editor
+  242  python3 ./editor/Beremiz.py
+  243  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grep
+  244  kill 3279
+  245  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grepps
+  246  kill 29722
+  247  kill 2436
+  248  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grepps
+  249  ps
+  250  sudo apt update
+  251  sudo apt install --only-upgrade python3-wxgtk4.0 python3-cairo libcairo2
+  252  pip install --upgrade --force-reinstall pycairo
+  253  pip install --upgrade --force-reinstall wxPython
+  254  cd ~/OpenPLC_Editor
+  255  python3 ./editor/Beremiz.py
+  256  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grepps
+  257  python3 ./editor/Beremiz.py
+  258  cd ~/OpenPLC_Editor
+  259  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grepps
+  260  kill 2436
+  261  python3 ./editor/Beremiz.py
+  262  cd ~/OpenPLC_Editor
+  263  python3 ./editor/Beremiz.py
+  264  cd ~/OpenPLC_Editor
+  265  python3 ./editor/Beremiz.py
+  266  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grepps
+  267  cd ~/OpenPLC_Editor
+  268  python3 ./editor/Beremiz.py
+  269  nl -ba /home/utente/Scrivania/progetto_plc_01/build/plc.st | sed -n '35,50p'
+  270  nl -ba /home/utente/Scrivania/progetto_plc_01/build/plc.st | sed -n '40,56p'
+  271  cd ~/OpenPLC_Editor
+  272  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grepps
+  273  python3 ./editor/Beremiz.py
+  274  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grepps
+  275  cd ~/OpenPLC_Editor
+  276  python3 ./editor/Beremiz.py
+  277  cd ~/OpenPLC_Editor
+  278  python3 ./editor/Beremiz.py
+  279  clear
+  280  exit
+  281  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grepps
+  282  kill 37398
+  283  kill 9320
+  284  kill 2436
+  285  cd ~/OpenPLC_Editor
+  286  python3 ./editor/Beremiz.py
+  287  clear
+  288  python3 ./editor/Beremiz.py
+  289  ps aux | grep -E 'Beremiz|service.py|OpenPLC' | grep -v grepps
+  290  cd ~/OpenPLC_Editor
+  291  python3 ./editor/Beremiz.py
+  292  reboot
+  293  cd ~/OpenPLC_Editor
+  294  python3 ./editor/Beremiz.py
+  295  clear
+  296  python3 ./editor/Beremiz.py
+  297  cd ~/OpenPLC_Editor
+  298  python3 ./editor/Beremiz.py
+  299  cd ~/OpenPLC_Editor
+  300  python3 ./editor/Beremiz.py
+  301  cd ~/OpenPLC_Editor
+  302  python3 ./editor/Beremiz.py
+  303  cd ~/OpenPLC_Editor
+  304  python3 ./editor/Beremiz.py
+  305  cd ~/OpenPLC_Editor
+  306  python3 ./editor/Beremiz.py
+  307  cd ~/OpenPLC_Editor
+  308  python3 ./editor/Beremiz.py
+  309  cd ~/OpenPLC_Editor
+  310  python3 ./editor/Beremiz.py
+  311  cd ~/OpenPLC_Editor
+  312  python3 ./editor/Beremiz.py
+  313  cd ~/OpenPLC_Editor
+  314  python3 ./editor/Beremiz.py
+  315  cd ~/OpenPLC_Editor
+  316  python3 ./editor/Beremiz.py
+  317  cd ~/OpenPLC_Editor
+  318  python3 ./editor/Beremiz.py
+  319  cd ~/OpenPLC_Editor
+  320  python3 ./editor/Beremiz.py
+  321  cd ~/OpenPLC_Editor
+  322  python3 ./editor/Beremiz.py
+  323  cd ~/OpenPLC_Editor
+  324  python3 ./editor/Beremiz.py
+  325  cd ~/OpenPLC_Editor
+  326  python3 ./editor/Beremiz.py
+  327  cd ~/OpenPLC_Editor
+  328  python3 ./editor/Beremiz.py
+  329  cd ~/OpenPLC_Editor
+  330  python3 ./editor/Beremiz.py
+  331  clear
+  332  cd ~/OpenPLC_Editor
+  333  python3 ./editor/Beremiz.py
+  334  cd ~/OpenPLC_Editor
+  335  python3 ./editor/Beremiz.py
+  336  cd ~/OpenPLC_Editor
+  337  python3 ./editor/Beremiz.py
+  338  cd ~/OpenPLC_Editor
+  339  python3 ./editor/Beremiz.py
+  340  cd ~/OpenPLC_Editor
+  341  python3 ./editor/Beremiz.py
+  342  clear
+  343  cd ..
+  344  clear
+  345  cd ~/OpenPLC_Editor
+  346  python3 ./editor/Beremiz.py
+  347  cd ~/OpenPLC_Editor
+  348  python3 ./editor/Beremiz.py
+  349  clear
+  350  exit
+  351  cd ~/OpenPLC_Editor
+  352  python3 ./editor/Beremiz.py
+  353  exit
+  354  cd ~/OpenPLC_Editor
+  355  python3 ./editor/Beremiz.py
+  356  exit
+  357  cd ~/OpenPLC_Editor
+  358  python3 ./editor/Beremiz.py
+  359  exit
+  360  cd ~/OpenPLC_Editor
+  361  python3 ./editor/Beremiz.py
+  362  clear
+  363  cd ~/OpenPLC_Editor
+  364  python3 ./editor/Beremiz.py
+  365  cd ~/OpenPLC_Editor
+  366  python3 ./editor/Beremiz.py
+  367  exit
+  368  cd ~/OpenPLC_Editor
+  369  python3 ./editor/Beremiz.py
+  370  cd ~/OpenPLC_Editor
+  371  python3 ./editor/Beremiz.py
+  372  exit
+  373  cd ~/OpenPLC_Editor
+  374  python3 ./editor/Beremiz.py
+  375  cd ~/OpenPLC_Editor
+  376  python3 ./editor/Beremiz.py
+  377  clear
+  378  cd ~/OpenPLC_Editor
+  379  python3 ./editor/Beremiz.py
+  380  exit
+  381  cd ~/OpenPLC_Editor
+  382  python3 ./editor/Beremiz.py
+  383  cd ~/OpenPLC_Editor
+  384  python3 ./editor/Beremiz.py
+  385  cd ~/OpenPLC_Editor
+  386  python3 ./editor/Beremiz.py
+  387  cd ~/OpenPLC_Editor
+  388  python3 ./editor/Beremiz.py
+  389  cd ~/OpenPLC_Editor
+  390  python3 ./editor/Beremiz.py
+  391  clear
+  392  reboot
+  393  cd ~/OpenPLC_Editor
+  394  python3 ./editor/Beremiz.py
+  395  cd ~/OpenPLC_Editor
+  396  python3 ./editor/Beremiz.py
+  397  exit
+  398  cd ~/OpenPLC_Editor
+  399  python3 ./editor/Beremiz.py
+  400  cd ~/OpenPLC_Editor
+  401  python3 ./editor/Beremiz.py
+  402  cd ~/OpenPLC_Editor
+  403  python3 ./editor/Beremiz.py
+  404  cd ~/OpenPLC_Editor
+  405  python3 ./editor/Beremiz.py
+  406  pkill -f "python3 ./editor/Beremiz.py"
+  407  cd ~/OpenPLC_Editor
+  408  pkill -f "python3 ./editor/Beremiz.py"
+  409  cd ~/OpenPLC_Editor
+  410  python3 ./editor/Beremiz.py
+  411  pkill -f "python3 ./editor/Beremiz.py"
+  412  python3 ./editor/Beremiz.py
+  413  pkill -f "python3 ./editor/Beremiz.py"
+  414  cd ~/OpenPLC_Editor
+  415  python3 ./editor/Beremiz.py
+  416  pkill -f "python3 ./editor/Beremiz.py"
+  417  python3 ./editor/Beremiz.py
+  418  pkill -f "python3 ./editor/Beremiz.py"
+  419  cd ~/OpenPLC_Editor
+  420  pkill -f "python3 ./editor/Beremiz.py"
+  421  python3 ./editor/Beremiz.py
+  422  pkill -f "python3 ./editor/Beremiz.py"
+  423  python3 ./editor/Beremiz.py
+  424  pkill -f "python3 ./editor/Beremiz.py"
+  425  cd ~/OpenPLC_Editor
+  426  python3 ./editor/Beremiz.py
+  427  clear
+  428  pkill -f "python3 ./editor/Beremiz.py"
+  429  python3 ./editor/Beremiz.py
+  430  cd ~/OpenPLC_Editor
+  431  pkill -f "python3 ./editor/Beremiz.py"
+  432  python3 ./editor/Beremiz.py
+  433  clear
+  434  python3 -c "import cairo; print(cairo.version)"
+  435  python3 -c "import cairo; s=cairo.ImageSurface(cairo.FORMAT_ARGB32,100,100); print('Cairo OK')"
+  436  python3 -c "import cairo; s=cairo.ImageSurface(cairo.FORMAT_ARGB32,100,100); s.reference(); print('Reference OK')"
+  437  reboot
+  438  pkill -f "python3 ./editor/Beremiz.py"
+  439  cd ~/OpenPLC_Editor
+  440  python3 ./editor/Beremiz.py
+  441  pkill -f "python3 ./editor/Beremiz.py"
+  442  ps
+  443  top
+  444  clear
+  445  cd ~/OpenPLC_Editor
+  446  pkill -f "python3 ./editor/Beremiz.py"
+  447  python3 ./editor/Beremiz.py
+  448  clear
+  449  pkill -f "python3 ./editor/Beremiz.py"
+  450  python3 ./editor/Beremiz.py
+  451  clear
+  452  exi
+  453  sudo apt update
+  454  sudo apt install --reinstall libcairo2 python3-cairo
+  455  clear
+  456  python3 -c "import cairo; print('Cairo OK')"
+  457  /usr/bin/python3 -c "import cairo; print('Cairo OK')"
+  458  /usr/bin/python3 -c "import cairo; s=cairo.ImageSurface(cairo.FORMAT_ARGB32,100,100); print('Surface OK')"
+  459  cd /home/utente/OpenPLC_Editor
+  460  /usr/bin/python3 editor/service.py -p 61613 -i localhost -x 1
+  461  mkdir -p /tmp/openplc-test
+  462  cd /home/utente/OpenPLC_Editor
+  463  /usr/bin/python3 editor/service.py -p 61613 -i localhost -x 1 /tmp/openplc-test
+  464  clear
+  465  cd /home/utente/OpenPLC_Editor
+  466  python3 editor/OpenPLCEditor.py
+  467  pkill -f "python3 ./editor/Beremiz.py"
+  468  cd ~/OpenPLC_Editor
+  469  python3 ./editor/Beremiz.py
+  470  echo $DISPLAY
+  471  echo $WAYLAND_DISPLAY
+  472  echo $XDG_SESSION_TYPE
+  473  /usr/bin/python3 -c "import tkinter; print('Tk OK')"
+  474  sudo apt update
+  475  sudo apt install python3-tk
+  476  clear
+  477  /usr/bin/python3 -c "import tkinter; print('Tk OK')"
+  478  cd ~/OpenPLC_Editor
+  479  python3 ./editor/Beremiz.py
+  480  pkill -f OpenPLC
+  481  pkill -f 'editor/service.py'
+  482  cd ~/OpenPLC_Editor
+  483  python3 ./editor/Beremiz.py
+  484  cd ~/OpenPLC_Editorexit
+  485  exit
+  486  cd ~/OpenPLC_Editor
+  487  ls
+  488  pkill -f OpenPLC
+  489  pkill -f Beremiz
+  490  pkill -f 'service.py'
+  491  cd ~/OpenPLC_Editor
+  492  ./openplc_editor.sh
+  493  python3 --version
+  494  apt-cache policy python3-wxgtk4.0
+  495  clear
+  496  which python3
+  497  /usr/bin/python3 -c "import wx; print(wx.version())"
+  498  dpkg -L python3-wxgtk4.0 | grep '/wx'
+  499  clear
+  500  /usr/bin/python3 -c "import wx; print(wx.version())"
+  501  cd ~/OpenPLC_Editor
+  502  cat openplc_editor.sh
+  503  /home/utente/OpenPLC_Editor/.venv/bin/python3
+  504  cd ~/OpenPLC_Editor
+  505  ./.venv/bin/python3 -c "import wx; print(wx.version())"
+  506  cd ~/OpenPLC_Editor
+  507  ./.venv/bin/python3 -c "import sys; print(sys.version); print(sys.executable)"
+  508  [200~/home/utente/OpenPLC_Editor/.venv/bin/python3
+  509  Python 3.9.25
+  510  ~
+  511  exit
+  512  ls -l ~/OpenPLC_Editor/.venv/bin/python3
+  513  ls -l ~/OpenPLC_Editor/.venv/bin/python3.9
+  514  ~/OpenPLC_Editor/.venv/bin/python3.9 -m pip --version
+  515  ~/OpenPLC_Editor/.venv/bin/python3.9 -m pip list
+  516  cd ~/OpenPLC_Editor
+  517  ./.venv/bin/python3.9 -m pip install wxPython
+  518  exit
+  519  pkill -f OpenPLC
+  520  cd ~/OpenPLC_Editor
+  521  python3 ./editor/Beremiz.py
+  522  clear
+  523  python3 ./editor/Beremiz.py
+  524  exit
+  525  cd ~/OpenPLC_Editor
+  526  python3 ./editor/Beremiz.py
+  527  clera
+  528  exit
+  529  cd ~/OpenPLC_Editor
+  530  python3 ./editor/Beremiz.py
+  531  cd Scriva*
+  532  nano run_Plc.txt
+  533  exit
+  534  cd ~/OpenPLC_Editor
+  535  python3 ./editor/Beremiz.py
+  536  clear
+  537  cd ~/OpenPLC_Editor
+  538  python3 ./editor/Beremiz.py
+  539  clear
+  540  python3 ./editor/Beremiz.py
+  541  cd ~/OpenPLC_Editor
+  542  python3 ./editor/Beremiz.py
+  543  cd ~/OpenPLC_Editor
+  544  python3 ./editor/Beremiz.py
+  545  cd ~/OpenPLC_Editor
+  546  python3 ./editor/Beremiz.py
+  547  cd ~/OpenPLC_Editor
+  548  python3 ./editor/Beremiz.py
+  549  cd ~/OpenPLC_Editor
+  550  python3 ./editor/Beremiz.py
+  551  cd ~/OpenPLC_Editor
+  552  python3 ./editor/Beremiz.py
+  553  cd ~/OpenPLC_Editor
+  554  python3 ./editor/Beremiz.py
+  555  clear
+  556  exit
+  557  cd ~/OpenPLC_Editor
+  558  python3 ./editor/Beremiz.py
+  559  cd ~/OpenPLC_Editor
+  560  python3 ./editor/Beremiz.py
+  561  cd ~/OpenPLC_Editor
+  562  python3 ./editor/Beremiz.py
+  563  cd ~/OpenPLC_Editor
+  564  python3 ./editor/Beremiz.py
+  565  reboot
+  566  cd ~/OpenPLC_Editor
+  567  python3 ./editor/Beremiz.py
+  568  cls
+  569  clear
+  570  python3 ./editor/Beremiz.py
+  571  cd ~/OpenPLC_Editor
+  572  python3 ./editor/Beremiz.py
+  573  sudo apt install kate
+  574  cd Scriva*
+  575  python3 test.py
+  576  clear
+  577  python3 test.py
+  578  clear
+  579  python3 test.py
+  580  clear
+  581  python3 test.py
+  582  clear
+  583  python3 test.py
+  584  clear
+  585  python3 test.py
+  586  clear
+  587  python3 test.py
+  588  clear
+  589  python3 test.py
+  590  clear
+  591  python3 test.py
+  592  clear
+  593  python3 test.py
+  594  clear
+  595  python3 test.py
+  596  clear
+  597  python3 test.py
+  598  clear
+  599  python3 test.py
+  600  clear
+  601  python3 test.py
+  602  clear
+  603  python3 test.py
+  604  clear
+  605  python3 test.py
+  606  clear
+  607  python3 test.py
+  608  clear
+  609  python3 test.py
+  610  clear
+  611  python3 test.py
+  612  clear
+  613  python3 test.py
+  614  clear
+  615  python3 test.py
+  616  cd ~/OpenPLC_Editor
+  617  python3 ./editor/Beremiz.py
+  618  cd Sciva*
+  619  cd Scri*
+  620  clear
+  621  cd ~/OpenPLC_Editor
+  622  python3 ./editor/Beremiz.py
+  623  clear
+  624  python3 ./editor/Beremiz.py
+  625  cd ~/OpenPLC_Editor
+  626  python3 ./editor/Beremiz.py
+  627  cd ~/OpenPLC_Editor
+  628  python3 ./editor/Beremiz.py
+  629  cd ~/OpenPLC_Editor
+  630  python3 ./editor/Beremiz.py
+  631  cd ~/OpenPLC_Editor
+  632  python3 ./editor/Beremiz.py
+  633  cd ~/OpenPLC_Editor
+  634  python3 ./editor/Beremiz.py
+  635  cd ~/OpenPLC_Editor
+  636  python3 ./editor/Beremiz.py
+  637  cd ~/OpenPLC_Editor
+  638  python3 ./editor/Beremiz.py
+  639  cd ~/OpenPLC_Editor
+  640  python3 ./editor/Beremiz.py
+  641  cd ~/OpenPLC_Editor
+  642  python3 ./editor/Beremiz.py
+  643  cd ~/OpenPLC_Editor
+  644  python3 ./editor/Beremiz.py
+  645  cd ~/OpenPLC_Editor
+  646  python3 ./editor/Beremiz.py
+  647  cd ~/OpenPLC_Editor
+  648  python3 ./editor/Beremiz.py
+  649  cd ~/OpenPLC_Editor
+  650  python3 ./editor/Beremiz.py
+  651  cd ~/OpenPLC_Editor
+  652  python3 ./editor/Beremiz.py
+  653  cd ~/OpenPLC_Editor
+  654  python3 ./editor/Beremiz.py
+  655  cd ~/OpenPLC_Editor
+  656  python3 ./editor/Beremiz.py
+  657  cd ~/OpenPLC_Editor
+  658  python3 ./editor/Beremiz.py
+  659  clear
+  660  cd ~/OpenPLC_Editor
+  661  python3 ./editor/Beremiz.py
+  662  cd ~/OpenPLC_Editor
+  663  python3 ./editor/Beremiz.py
+  664  cd ~/OpenPLC_Editor
+  665  python3 ./editor/Beremiz.py
+  666  cd ~/OpenPLC_Editor
+  667  python3 ./editor/Beremiz.py
+  668  clear
+  669  exit
+  670  python3 ./editor/Beremiz.py
+  671  cd ~/OpenPLC_Editor
+  672  python3 ./editor/Beremiz.py
+  673  cd ~/OpenPLC_Editor
+  674  python3 ./editor/Beremiz.py
+  675  clear
+  676  reboot
+  677  python3 ./editor/Beremiz.py
+  678  cd ~/OpenPLC_Editor
+  679  python3 ./editor/Beremiz.py
+  680  cd ~/OpenPLC_Editor
+  681  python3 ./editor/Beremiz.py
+  682  clear
+  683  python3 ./editor/Beremiz.py
+  684  cd ~/OpenPLC_Editor
+  685  python3 ./editor/Beremiz.py
+  686  cd ~/OpenPLC_Editor
+  687  python3 ./editor/Beremiz.py
+  688  cd ~/OpenPLC_Editor
+  689  python3 ./editor/Beremiz.py
+  690  clear
+  691  python3 ./editor/Beremiz.py
+  692  clear
+  693  python3 ./editor/Beremiz.py
+  694  clear
+  695  python3 ./editor/Beremiz.py
+  696  cd ~/OpenPLC_Editor
+  697  python3 ./editor/Beremiz.py
+  698  clear
+  699  cd ~/OpenPLC_Editor
+  700  python3 ./editor/Beremiz.py
+  701  cd ~/OpenPLC_Editor
+  702  python3 ./editor/Beremiz.py
+  703  cd ~/OpenPLC_Editor
+  704  python3 ./editor/Beremiz.py
+  705  cd ~/OpenPLC_Editor
+  706  python3 ./editor/Beremiz.py
+  707  cd ~/OpenPLC_Editor
+  708  python3 ./editor/Beremiz.py
+  709  cd ~/OpenPLC_Editor
+  710  python3 ./editor/Beremiz.py
+  711  cd ~/OpenPLC_Editor
+  712  python3 ./editor/Beremiz.py
+  713  cd ~/OpenPLC_Editor
+  714  python3 ./editor/Beremiz.py
+  715  cd ~/OpenPLC_Editor
+  716  python3 ./editor/Beremiz.py
+  717  cd ~/OpenPLC_Editor
+  718  python3 ./editor/Beremiz.py
+  719  reboot
+  720  cd ~/OpenPLC_Editor
+  721  python3 ./editor/Beremiz.py
+  722  cd ~/OpenPLC_Editor
+  723  python3 ./editor/Beremiz.py
+  724  cd ~/OpenPLC_Editor
+  725  python3 ./editor/Beremiz.py
+  726  cd ~/OpenPLC_Editor
+  727  python3 ./editor/Beremiz.py
+  728  clear
+  729  python3 ./editor/Beremiz.py
+  730  cd ~/OpenPLC_Editor
+  731  python3 ./editor/Beremiz.py
+  732  clear
+  733  python3 ./editor/Beremiz.py
+  734  clear
+  735  python3 ./editor/Beremiz.py
+  736  cd ~/OpenPLC_Editor
+  737  python3 ./editor/Beremiz.py
+  738  cd ~/OpenPLC_Editor
+  739  python3 ./editor/Beremiz.py
+  740  cd ~/OpenPLC_Editor
+  741  python3 ./editor/Beremiz.py
+  742  cd ~/OpenPLC_Editor
+  743  python3 ./editor/Beremiz.py
+  744  cd ~/OpenPLC_Editor
+  745  python3 ./editor/Beremiz.py
+  746  cd ~/OpenPLC_Editor
+  747  python3 ./editor/Beremiz.py
+  748  cd ~/OpenPLC_Editor
+  749  python3 ./editor/Beremiz.py
+  750  cd ~/OpenPLC_Editor
+  751  python3 ./editor/Beremiz.py
+  752  reboot
+  753  cd ~/OpenPLC_Editor
+  754  python3 ./editor/Beremiz.py
+  755  cd ~/OpenPLC_Editor
+  756  python3 ./editor/Beremiz.py
+  757  clear
+  758  python3 ./editor/Beremiz.py
+  759  clear
+  760  python3 ./editor/Beremiz.py
+  761  clear
+  762  python3 ./editor/Beremiz.py
+  763  clear
+  764  python3 ./editor/Beremiz.py
+  765  clear
+  766  python3 ./editor/Beremiz.py
+  767  cd ~/OpenPLC_Editor
+  768  python3 ./editor/Beremiz.py
+  769  clear
+  770  python3 ./editor/Beremiz.py
+  771  clear
+  772  python3 ./editor/Beremiz.py
+  773  cd ~/OpenPLC_Editor
+  774  python3 ./editor/Beremiz.py
+  775  clear
+  776  python3 ./editor/Beremiz.py
+  777  clear
+  778  ls -la ~/OpenPLC_Editor
+  779  which openplc_editor
+  780  ~/OpenPLC_Editor
+  781  rm -rf ~/OpenPLC_Editor
+  782  clear
+  783  ls
+  784  ~/OpenPLC_Editor_backup/.venv/bin/pip list
+  785  find ~/OpenPLC_Editor_backup -maxdepth 4 -type f -name "python" 2>/dev/null
+  786  find ~/OpenPLC_Editor_backup -maxdepth 4 -type f -name "pip" 2>/dev/null
+  787  python3 --version
+  788  python3 -m pip list
+  789  cd Scri*
+  790  clear
+  791  ls
+  792  clear
+  793  ls
+  794  chmod +x OpenPLC.Editor-4.3.3.AppImage
+  795  ./OpenPLC.Editor-4.3.3.AppImage
+  796  find ~/.local/share/applications /usr/share/applications -iname '*openplc*' 2>/dev/null
+  797  /home/utente/.local/share/applications/OpenPLC_Editor.desktop
+  798  rm ~/.local/share/applications/OpenPLC_Editor.desktop
+  799  clear
+  800  ls
+  801  chmod +x ~/OpenPLC.Editor-4.3.3.AppImage
+  802  ~/OpenPLC.Editor-4.3.3.AppImage
+  803  ls
+  804  mkdir -p ~/.local/share/applications
+  805  cat > ~/.local/share/applications/openplc-editor.desktop <<'EOF'
+  806  [Desktop Entry]
+  807  Name=OpenPLC Editor 4.3.3
+  808  Comment=OpenPLC Programming Editor
+  809  Exec=/home/utente/OpenPLC.Editor-4.3.3.AppImage
+  810  Terminal=false
+  811  Type=Application
+  812  Categories=Development;Engineering;
+  813  Icon=applications-engineering
+  814  StartupNotify=true
+  815  EOF
+  816  chmod +x ~/.local/share/applications/openplc-editor.desktop
+  817  reboot
+  818  flask
+  819  clear
+  820  exit
+  821  cd Do*
+  822  ls
+  823  chmod +x OpenPLC.Editor-4.4.0.AppImage
+  824  ./OpenPLC.Editor-4.4.0.AppImage
+  825  cd Do*
+  826  ls 
+  827  mkdir -p ~/.local/share/applications
+  828  nano ~/.local/share/applications/openplc-editor.desktop
+  829  [Desktop Entry]
+  830  Version=1.0
+  831  Type=Application
+  832  Name=OpenPLC Editor 4.4.0
+  833  Comment=OpenPLC Editor
+  834  Exec=/home/utente/Documenti/OpenPLC.Editor-4.4.0.AppImage
+  835  Icon=applications-engineering
+  836  Terminal=false
+  837  Categories=Development;Engineering;
+  838  clear
+  839  nano ~/.local/share/applications/openplc-editor.desktop
+  840  sudo apt update && sudo apt install smartmontools
+  841  sudo dnf install smartmontools
+  842  sudo apt install dnf
+  843  clear
+  844  lsblk
+  845  sudo smartctl -H /dev/sda
+  846  sudo smartctl -a /dev/sda
+  847  sudo smartctl -t short /dev/sda
+  848  sudo smartctl -a /dev/sda
+  849  reboot
+  850  mysqql -u root -p
+  851  sudo mysql -u root -p
+  852  exit
+  853  ls 
+  854  cd Scr*
+  855  clear
+  856  cd Flask*
+  857  cd Flas*
+  858  ls
+  859  cd FlaskReti-main 
+  860  clear
+  861  ls
+  862  c d..
+  863  cd ..
+  864  exit
+  865  cd /Scrivania/
+  866  cd Scr*
+  867  clear
+  868  ls
+  869  cd re*
+  870  ls
+  871  python app.py
+  872  python3 app.py
+  873  pip install pandas
+  874  python3 app.py
+  875  pip install mysql
+  876  sudo apt update
+  877  sudo apt install python3-dev default-libmysqlclient-dev build-essential pkg-config
+  878  pip install mysqlclient
+  879  pkg-config --exists mysqlclient && echo "MySQL OK"
+  880  clear
+  881  python3 app.py
+  882  nano app.py
+  883  python3 -m pip install mysql-connector-python
+  884  python3 -c "import mysql.connector; print('MySQL Connector installato correttamente')"
+  885  clear
+  886  nano app.py
+  887  python3 app.py
+  888  pip3 install bme280
+  889  sudo apt update
+  890  sudo apt install python3-smbus
+  891  sudo apt install python3-pip
+  892  pip3 install bme280
+  893  python3 '/home/utente/Scrivania/FlaskMonitoredCPU-main/SensorePre.py' 
+  894  pip install smbus2
+  895  python3 '/home/utente/Scrivania/FlaskMonitoredCPU-main/SensorePre.py' 
+  896  sudo python3 '/home/utente/Scrivania/FlaskMonitoredCPU-main/SensorePre.py' 
+  897  pip3 install smbus2
+  898  clear
+  899  cd Scri*
+  900  ls
+  901  cd FlaskMonitoredCPU-main 
+  902  ls
+  903  cd mo*
+  904  ls
+  905  python3 flas_monitored.py 
+  906  cd Scri*
+  907  ls
+  908  cd mo*
+  909  ls
+  910  python3 flask_app.py
+  911  cd Scri*
+  912  cd moni*
+  913  ls
+  914  python3 /home/utente/Scrivania/monitored/ flask_app.py
+  915  cd Scri*
+  916  ls
+  917  cd Fls*
+  918  cd mo*
+  919  ls
+  920  cd Fla*
+  921  cd mo*
+  922  ls
+  923  python3 flask_app.py
+  924  ls
+  925  python3 app_monitored.py 
+  926  python --version
+  927  python3 --version
+  928  python3 -m pip install --user Django
+  929  clear
+  930  python3 -m django --version
+  931  cd Scr*
+  932  clear
+  933  cd ~/Progetti/Django
+  934  django-admin startproject sistemi
+  935  clear
+  936  django-admin startproject sistemi
+  937  clear
+  938  django-admin startproject sistemi
+  939  cd si*
+  940  python3 manage.py runserver
+  941  ls 
+  942  clear
+  943  python3 manage.py startapp insegnanti
+  944  ls 
+  945  python3 manage.py startapp insegnanti
+  946  clear
+  947  ls
+  948  xed insegnanti/models.py
+  949  python3 manage.py makemigrations insegnanti
+  950  clear
+  951  python3 manage.py makemigrations insegnanti
+  952  clear
+  953  ls
+  954  xed sistemi/settings.py
+  955  python3 manage.py check
+  956  clear
+  957  python3 manage.py showmigrations
+  958  clear
+  959  xed insegnanti/models.py
+  960  python3 manage.py makemigrations insegnanti
+  961  clear
+  962  python3 manage.py migrate
+  963  clear
+  964  python3 manage.py dbshell
+  965  cler
+  966  clear
+  967  python3 manage.py dbshell
+  968  clear
+  969  xed insegnanti/admin.py
+  970  python3 manage.py createsuperuser
+  971  clear
+  972  python3 manage.py runserver
+  973  clear
+  974  xed sistemi/urls.py
+  975  python3 manage.py runserver
+  976  clear
+  977  xed insegnanti/views.py
+  978  xed insegnanti/urls.py
+  979  xed insegnanti/templates/insegnanti/nuovo.html
+  980  clear
+  981  ls insegnanti/templates/insegnanti/
+  982  mkdir -p insegnanti/templates/insegnanti
+  983  ls insegnanti/templates/insegnanti
+  984  xed insegnanti/templates/insegnanti/nuovo.html
+  985  clear
+  986  xed insegnanti/urls.py
+  987  clear
+  988  xed insegnanti/urls.py
+  989  python3 manage.py runserver
+  990  xed sistemi/urls.py
+  991  xed insegnanti/urls.py
+  992  clear
+  993  python3 manage.py check
+  994  python3 manage.py runserver
+  995  clear
+  996  xed insegnanti/views.py
+  997  clear
+  998  xed insegnanti/views.py
+  999  clear
+ 1000  python3 manage.py runserver
+ 1001  clear
+ 1002  xed insegnanti/views.py
+ 1003  python3 manage.py runserver
+ 1004  clear
+ 1005  [200~cd ~/Scrivania/sistemi
+ 1006  mkdir -p insegnanti/templates/insegnanti
+ 1007  nano insegnanti/templates/insegnanti/lista.html~
+ 1008  clear
+ 1009  python3 manage.py runserver
+ 1010  clear
+ 1011  cd ~/Scrivania/sistemi
+ 1012  ls
+ 1013  ls -R insegnanti
+ 1014  mv insegnanti/templates/insegnanti/lista.html~ insegnanti/templates/insegnanti/lista.html
+ 1015  ls -l insegnanti/templates/insegnanti/
+ 1016  clear
+ 1017  python3 manage.py runserver
+ 1018  clear
+ 1019  python3 manage.py runserver
+ 1020  clear
+ 1021  cat insegnanti/models.py
+ 1022  nano  insegnanti/models.py
+ 1023  cat insegnanti/views.py
+ 1024  clear
+ 1025  nano insegnanti/views.py
+ 1026  cat > insegnanti/views.py <<'EOF'
+ 1027  from datetime import date
+ 1028  from django.shortcuts import render, redirect
+ 1029  from .models import Insegnante
+ 1030  def lista_insegnanti(request):
+ 1031      insegnanti = Insegnante.objects.all().order_by('cognome')
+ 1032      return render(
+ 1033          request,
+ 1034          'insegnanti/lista.html',
+ 1035          {'insegnanti': insegnanti}
+ 1036      )
+ 1037  def nuovo_insegnante(request):
+ 1038      errore = None
+ 1039      if request.method == 'POST':
+ 1040          nome = request.POST.get('nome', '').strip()
+ 1041          cognome = request.POST.get('cognome', '').strip()
+ 1042          data_nascita_input = request.POST.get('data_nascita')
+ 1043          try:
+ 1044              data_nascita = date.fromisoformat(data_nascita_input)
+ 1045          except (ValueError, TypeError):
+ 1046              data_nascita = None
+ 1047          foto = request.FILES.get('foto')
+ 1048          if not nome or not cognome or not data_nascita:
+ 1049              errore = "Compilare tutti i campi obbligatori."
+ 1050          elif foto and (
+ 1051              foto.content_type not in [
+ 1052                  'image/jpeg',
+ 1053                  'image/png',
+ 1054                  'image/webp'
+ 1055              ]
+ 1056              or foto.size > 5 * 1024 * 1024
+ 1057          ):
+ 1058              errore = "Caricare JPG, PNG o WEBP massimo 5 MB."
+ 1059          else:
+ 1060              Insegnante.objects.create(
+ 1061                  nome=nome,
+ 1062                  cognome=cognome,
+ 1063                  data_nascita=data_nascita,
+ 1064                  foto=foto
+ 1065              )
+ 1066              return redirect('lista_insegnanti')
+ 1067      return render(
+ 1068          request,
+ 1069          'insegnanti/nuovo.html',
+ 1070          {'errore': errore}
+ 1071      )
+ 1072  EOF
+ 1073  clear
+ 1074  python manage.py check
+ 1075  python3  manage.py check
+ 1076  cat > insegnanti/models.py <<'EOF'
+ 1077  from django.db import models
+ 1078  class Insegnante(models.Model):
+ 1079      nome = models.CharField(max_length=100)
+ 1080      cognome = models.CharField(max_length=100)
+ 1081      data_nascita = models.DateField()
+ 1082      foto = models.ImageField(
+ 1083          upload_to='insegnanti/',
+ 1084          null=True,
+ 1085          blank=True
+ 1086      )
+ 1087      def __str__(self):
+ 1088          return f"{self.nome} {self.cognome}"
+ 1089  EOF
+ 1090  clear
+ 1091  python3  manage.py check
+ 1092  python3 -m pip install Pillow
+ 1093  python3 manage.py check
+ 1094  python3 manage.py makemigrations insegnanti
+ 1095  clear
+ 1096  cd Scr*
+ 1097  ls
+ 1098  cd si*
+ 1099  ls
+ 1100  python3 manage.py runserver
+ 1101  clear
+ 1102  cd ..
+ 1103  history > cronologia.txt

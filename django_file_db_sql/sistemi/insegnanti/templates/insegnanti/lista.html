@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Elenco insegnanti</title>
+</head>
+<body>
+
+    <h1>Elenco insegnanti</h1>
+
+    <p>
+        <a href="{% url 'nuovo_insegnante' %}">
+            Inserisci nuovo insegnante
+        </a>
+    </p>
+
+    {% if insegnanti %}
+        <table border="1" cellpadding="8">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nome</th>
+                    <th>Cognome</th>
+                    <th>Data di nascita</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for insegnante in insegnanti %}
+                    <tr>
+                        <td>{{ insegnante.id }}</td>
+                                                         
+                         <td>
+                            {% if insegnante.foto %}
+                                <img src="{{ insegnante.foto.url }}"
+                                     width="100"
+                                     alt="Foto insegnante">
+                            {% else %}
+                                Nessuna foto
+                            {% endif %}
+                        </td>
+
+                            <td>{{ insegnante.nome }}</td>
+                        <td>{{ insegnante.cognome }}</td>
+                        <td>{{ insegnante.data_nascita }}</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p>Nessun insegnante presente.</p>
+    {% endif %}
+
+</body>
+</html>
