@@ -1,0 +1,55 @@
+python3 -m pip install --user Django
+python3 -m django --version
+django-admin startproject sistemi
+django-admin startproject sistemi
+django-admin startproject sistemi
+python3 manage.py runserver
+python3 manage.py startapp insegnanti
+python3 manage.py startapp insegnanti
+python3 manage.py makemigrations insegnanti
+python3 manage.py makemigrations insegnanti
+python3 manage.py check
+python3 manage.py showmigrations
+python3 manage.py makemigrations insegnanti
+python3 manage.py migrate
+python3 manage.py dbshell
+python3 manage.py dbshell
+python3 manage.py createsuperuser
+python3 manage.py runserver
+python3 manage.py runserver
+python3 manage.py runserver
+python3 manage.py check
+python3 manage.py runserver
+python3 manage.py runserver
+python3 manage.py runserver
+python3 manage.py runserver
+python3 manage.py runserver
+python3 manage.py runserver
+python manage.py check
+python3 manage.py check
+python3 manage.py check
+python3 manage.py check
+python3 manage.py makemigrations insegnanti
+python3 manage.py runserver
+python3 manage.py runserver
+python manage.py startapp foto
+python3 manage.py startapp foto
+python manage.py startapp foto
+python3 manage.py startapp foto
+python manage.py startapp foto_app
+python3 manage.py startapp foto_app
+django-admin startproject config .
+python3 manage.py startapp foto_app
+django-admin startproject config
+python3 manage.py startapp foto_app
+python3 manage.py makemigrations
+python3 manage.py migrate
+python3 manage.py runserver
+python3 manage.py check
+python3 manage.py check
+python3 manage.py check
+python3 manage.py makemigrations
+python3 manage.py migrate
+python3 manage.py makemigrations
+python3 manage.py migrate
+python3 manage.py runserver
